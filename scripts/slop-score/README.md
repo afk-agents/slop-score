@@ -2,9 +2,13 @@
 
 A self-contained command-line tool for analyzing text files for AI "slop" patterns.
 
+## Credits
+
+This CLI is a port of [slop-score](https://github.com/sam-paech/slop-score) by [Sam Paech](https://github.com/sam-paech). The original browser-based tool is available at [eqbench.com/slop-score.html](https://eqbench.com/slop-score.html).
+
 ## Background
 
-This CLI tool is a TypeScript port of the browser-based slop-score analyzer from the parent repository. It was created to enable automated text analysis without requiring a browser environment.
+This CLI tool is a TypeScript port of the browser-based slop-score analyzer. It was created to enable automated text analysis without requiring a browser environment.
 
 ### What is "Slop"?
 
